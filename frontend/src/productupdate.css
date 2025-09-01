@@ -1,0 +1,106 @@
+/* productupdate.css */
+
+.product-update-wrapper {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 25px;
+  background: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.1);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.product-update-wrapper h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 1.8rem;
+  color: #333;
+}
+
+.product-update-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.product-update-form label {
+  display: flex;
+  flex-direction: column;
+  font-weight: 600;
+  color: #444;
+  font-size: 0.95rem;
+}
+
+.product-update-form input,
+.product-update-form textarea,
+.product-update-form button {
+  margin-top: 6px;
+  padding: 10px;
+  border: 1px solid #cccccc;
+  border-radius: 6px;
+  font-size: 0.95rem;
+}
+
+.product-update-form input:focus,
+.product-update-form textarea:focus {
+  outline: none;
+  border-color: #4a90e2;
+  box-shadow: 0px 0px 5px rgba(74, 144, 226, 0.5);
+}
+
+.product-update-form textarea {
+  resize: vertical;
+}
+
+.product-update-form small {
+  font-size: 0.8rem;
+  color: #777;
+  margin-top: 4px;
+}
+
+.product-update-form button {
+  background-color: #4a90e2;
+  border: none;
+  color: #ffffff;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.25s ease-in-out;
+}
+
+.product-update-form button:hover:not(:disabled) {
+  background-color: #357abd;
+}
+
+.product-update-form button:disabled {
+  background-color: #888;
+  cursor: not-allowed;
+}
+
+.loading {
+  text-align: center;
+  color: #666;
+  font-size: 1.2rem;
+  padding: 40px;
+}
+
+.error {
+  background: #ffe5e5;
+  color: #d9534f;
+  padding: 10px 14px;
+  border-radius: 5px;
+  font-size: 0.9rem;
+  margin-bottom: 15px;
+}
+
+.image-preview {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.current-product-image {
+  max-width: 180px;
+  max-height: 180px;
+  object-fit: cover;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+}

@@ -1,0 +1,77 @@
+/* footer.css */
+.footer {
+  width: 100%;
+  padding: 28px 0 22px 0;
+  background: #ffffff;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.footer-title {
+  font-size: 1.4rem;
+  font-weight: bold;
+  margin-bottom: 15px;
+  letter-spacing: 2px;
+}
+
+.brand-logos {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-bottom: 30px;
+}
+
+.brand-logo {
+  height: 40px;
+  object-fit: contain;
+  filter: grayscale(1) brightness(1.8);
+  background: transparent;
+  transition: filter 0.3s;
+  opacity: 0.86;
+}
+
+.brand-logo:hover {
+  filter: none;
+  opacity: 1;
+}
+
+.footer-links-section {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 40px;
+  margin-bottom: 20px;
+}
+
+.footer-column {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.footer-column h4 {
+  margin-bottom: 8px;
+  font-size: 1.1rem;
+  color: #f9b234;
+}
+
+.footer-column a {
+  color: #0a0a0a;
+  text-decoration: none;
+  font-size: 0.95rem;
+}
+
+.footer-column a:hover {
+  color: #3b3939;
+}
+
+.footer-bottom {
+  border-top: 1px solid #444;
+  padding-top: 10px;
+  font-size: 0.85rem;
+  color: #0a0a0a;
+}

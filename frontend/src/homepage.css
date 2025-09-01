@@ -1,0 +1,401 @@
+
+html, body {
+  margin: 0;
+  padding: 0;
+  height: auto;
+  overflow-y: auto;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #fff;
+}
+
+.homepage-container {
+  min-height: 100vh;
+  width: 101vw;
+  overflow-x: hidden;
+  background-color: #ffffff;
+  background-size: cover;
+  background-attachment: fixed;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  margin-top: -35px;
+  margin-left: -145px;
+}
+
+.navbars {
+  background-color: #e9ecef69;
+  color: #b4afd4;
+  padding: 16px 32px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.navbar-logo {
+  font-weight: 700;
+  font-size: 24px;
+  margin-left: 10px;
+  color: #333676;
+}
+
+.navbar-links {
+  list-style: none;
+  display: flex;
+  gap: 24px;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar-links li a {
+  color: #646cff;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.2s ease;
+}
+
+.navbar-links li a:hover {
+  color: #1f497f;
+}
+
+
+.banner-section {
+  width: 100%;
+  height: 400px;
+  background-image: url('https://img.freepik.com/premium-photo/trolley-shopping-bag-buying-shop-store-pastel-shopping-online-concept-with-smartphone-app_870512-5121.jpg');
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  text-align: center;
+  position: relative;
+  margin-top: 60px;
+}
+.banner-section::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.4);
+  z-index: 0;
+}
+.banner-content {
+  position: relative;
+  z-index: 1;
+  max-width: 600px;
+  padding: 20px;
+}
+.banner-content h1 {
+  font-size: 3rem;
+  margin-bottom: 15px;
+}
+.banner-content p {
+  font-size: 1.25rem;
+  margin-bottom: 25px;
+}
+.btn-shop {
+  padding: 14px 30px;
+  background-color: #1d72b8;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 1.2rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+.btn-shop:hover {
+  background-color: #1666a3;
+}
+
+.clear-btn {
+  background-color: #ff6b6b;
+  border-color: #ff6b6b;
+  color: white;
+}
+.clear-btn:hover {
+  background-color: #ff4c4c;
+  border-color: #ff4c4c;
+}
+
+.search-container {
+  max-width: 400px;
+  margin: 12px auto 0px;
+  text-align: center;
+}
+.search-input {
+  width: 100%;
+  padding: 10px 14px;
+  font-size: 16px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  outline: none;
+  transition: border-color 0.2s ease;
+}
+.search-input:focus {
+  border-color: #1d72b8;
+  box-shadow: 0 0 5px #1d72b8;
+}
+
+.deal-of-day {
+  max-width: 900px;
+  margin: 24px auto 32px auto;
+  background-color: rgba(29, 114, 184, 0.85);
+  color: white;
+  padding: 24px 32px;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+  text-align: center;
+}
+.deal-of-day h2 {
+  font-size: 2rem;
+  margin-bottom: 12px;
+}
+.deal-of-day p {
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+}
+.deal-of-day .btn-shop {
+  background-color: #071e87;
+  padding: 12px 28px;
+  font-size: 1.1rem;
+  border-radius: 25px;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  color: white;
+}
+.deal-of-day .btn-shop:hover {
+  background-color: #48aaf5;
+}
+
+.products-section {
+  flex-grow: 1;
+  padding: 32px 12px 12px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+.products-section h2 {
+  margin-bottom: 24px;
+  color: #333;
+  text-align: center;
+  font-size: 28px;
+}
+
+.products-grid {
+  display: grid;
+  gap: 24px;
+  padding-bottom: 10px;
+  -webkit-overflow-scrolling: touch;
+  grid-template-rows: repeat(2, 1fr);
+  grid-auto-flow: column;
+  justify-content: center;
+  grid-auto-columns: minmax(180px, 1fr);
+}
+
+.product-card {
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  transition: transform 0.2s ease;
+  width: 100%;
+}
+.product-card:hover {
+  transform: translateY(-6px);
+}
+.product-image {
+  width: 140px;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 6px;
+  margin-bottom: 12px;
+}
+.product-name {
+  font-size: 18px;
+  margin-bottom: 8px;
+  color: #1d1d1d;
+}
+.product-price {
+  font-size: 16px;
+  color: #1d72b8;
+  margin-bottom: 16px;
+  font-weight: 600;
+}
+
+.product-card .product-price-group {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 16px;
+}
+.wishlist-heart {
+  font-size: 1.4rem;
+  color: #999;
+  margin-left: 6px;
+  vertical-align: middle;
+  cursor: pointer;
+  user-select: none;
+  transition: color 0.2s, transform 0.2s;
+}
+.wishlist-heart:hover,
+.wishlist-heart.active {
+  color: #ff416d !important;
+  transform: scale(1.18);
+}
+.product-card .wishlist-heart {
+  margin-bottom: -2px;
+}
+
+
+.btn-add-cart {
+  background-color: #658bbc;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  font-size: 14px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+  width: 100%;
+}
+.btn-add-cart:hover {
+  background-color: #1666a3;
+}
+
+
+.footer {
+  width: 100%;
+  padding: 28px 0 22px 0;
+  background: #ffffff;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.footer-title {
+  font-size: 1.4rem;
+  font-weight: bold;
+  margin-bottom: 15px;
+  letter-spacing: 2px;
+}
+
+.brand-logos {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-bottom: 30px;
+}
+.brand-logo {
+  height: 40px;
+  object-fit: contain;
+  filter: grayscale(1) brightness(1.8);
+  background: transparent;
+  transition: filter 0.3s;
+  opacity: 0.86;
+}
+.brand-logo:hover {
+  filter: none;
+  opacity: 1;
+}
+
+
+.footer-links-section {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 40px;
+  margin-bottom: 20px;
+}
+
+.footer-column {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.footer-column h4 {
+  margin-bottom: 8px;
+  font-size: 1.1rem;
+  color: #f9b234;
+}
+
+.footer-column a {
+  color: #0a0a0a;
+  text-decoration: none;
+  font-size: 0.95rem;
+}
+.footer-column a:hover {
+  color: #3b3939;
+}
+
+
+.footer-bottom {
+  border-top: 1px solid #444;
+  padding-top: 10px;
+  font-size: 0.85rem;
+  color: #0a0a0a;
+}
+
+
+@media (max-width: 900px) {
+  .deal-of-day {
+    max-width: 98vw;
+    padding: 20px;
+  }
+  .products-grid {
+    grid-auto-columns: minmax(140px, 1fr);
+  }
+  .footer-title {
+    font-size: 17px;
+  }
+}
+@media (max-width: 600px) {
+  .deal-of-day {
+    max-width: 97vw;
+    padding: 16px;
+  }
+  .products-grid {
+    grid-template-rows: none;
+    grid-auto-flow: row;
+    grid-auto-columns: 100%;
+  }
+  .product-card {
+    width: 90vw;
+    max-width: none;
+  }
+  .brand-logos {
+    gap: 18px;
+  }
+  .brand-logo {
+    height: 28px;
+  }
+  .wishlist-heart {
+    font-size: 1.15rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .footer-links-section {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+.product-description {
+  color: #444;
+  font-size: 1rem;
+  margin: 6px 0 12px;
+  height: 44px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+

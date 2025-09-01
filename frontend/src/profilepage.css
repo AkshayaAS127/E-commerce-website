@@ -1,0 +1,111 @@
+.profile-simple-page-container {
+  margin: 98px auto 60px;
+  padding: 28px 20px;
+  box-sizing: border-box;
+  background: url('https://wallpapercave.com/wp/wp2814384.jpg') no-repeat center center;
+  background-size: cover;
+  background-attachment: fixed;
+
+  height: 100vh; 
+  
+  overflow: hidden;
+
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  width: 100vw;
+
+  margin-left: -117px;
+}
+
+.profile-simple-form {
+  background: #ffffff37;
+  padding: 25px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  width: 100%;
+  max-width: 400px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.05);
+}
+
+.profile-simple-form h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+  font-size: 22px;
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+.form-group label {
+  display: block;
+  font-weight: 500;
+  margin-bottom: 6px;
+  color: #444;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 8px 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+.form-group textarea {
+  resize: none;
+}
+
+.form-error {
+  background: #ffd6d6;
+  padding: 8px;
+  color: #b30000;
+  border-radius: 4px;
+  margin-bottom: 12px;
+  font-size: 14px;
+}
+
+.form-success {
+  background: #d6ffd6;
+  padding: 8px;
+  color: #006600;
+  border-radius: 4px;
+  margin-bottom: 12px;
+  font-size: 14px;
+}
+
+.button-group {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.button-group button {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  cursor: pointer;
+  border-radius: 4px;
+  font-size: 14px;
+  color: rgb(13, 13, 13);
+  transition: background 0.3s ease;
+}
+
+.button-group button[type="submit"] {
+  background: #3f51b5;
+}
+
+.button-group button[type="submit"]:hover {
+  background: #32408f;
+}
+
+.logout-btn {
+  background: #3f51b5;
+}
+
+.logout-btn:hover {
+  background: #c62828;
+}

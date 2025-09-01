@@ -1,0 +1,28 @@
+.admin-navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #222;
+  padding: 0.8rem 1.5rem;
+  color: white;
+}
+
+.admin-logo {
+  font-size: 1.4rem;
+  font-weight: bold;
+}
+
+.admin-nav-links {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+  cursor: pointer;
+}
+
+.admin-nav-links li {
+  transition: color 0.2s ease;
+}
+
+.admin-nav-links li:hover {
+  color: #0d6efd;
+}

@@ -1,0 +1,130 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  overflow: hidden; 
+  font-family: sans-serif;
+}
+
+.login-container {
+  position: fixed;
+  top: 0; 
+  left: 0;
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: url('https://wallpapercave.com/wp/wp4720681.jpg') no-repeat center center;
+  background-size: cover;
+  overflow: hidden;
+  margin: 0;
+  padding: 0;
+  z-index: 1000;
+}
+
+.login-container::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-color: rgba(161, 148, 148, 0.4);
+  z-index: 0;
+}
+
+.login-form {
+  position: relative;
+  z-index: 1;
+  background: rgba(169, 160, 160, 0.758);
+  width: 340px;
+  padding: 8px 28px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  
+}
+
+.login-form h2 {
+  margin-bottom: 16px;
+  text-align: center;
+  color: #1d1d1d;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.form-group label {
+  font-size: 15px;
+  color: #333;
+}
+
+.form-group input,
+.form-group textarea {
+  padding: 10px;
+  font-size: 15px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  resize: vertical;
+  box-sizing: border-box;
+}
+
+.login-error {
+  color: #d0312d;
+  background: #fff0f0;
+  padding: 7px 10px;
+  border-radius: 5px;
+  margin-bottom: 10px;
+  font-size: 14px;
+  text-align: center;
+}
+
+.login-form button {
+  padding: 10px;
+  background: #1d72b8;
+  border: none;
+  color: #fff;
+  font-size: 16px;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: 8px;
+  transition: background 0.2s;
+}
+
+.login-form button:hover {
+  background: #1666a3;
+}
+
+.signup-link {
+  margin-top: 10px;
+  font-size: 14px;
+  text-align: center;
+  color: #1666a3;
+}
+
+.signup-link a {
+  color: #1d72b8;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.signup-link a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 400px) {
+  .login-form {
+    width: 90vw;
+    padding: 24px 20px;
+  }
+  
+  
+  .form-group input,
+  .form-group textarea {
+    font-size: 14px;
+    padding: 8px;
+  }
+}

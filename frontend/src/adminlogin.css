@@ -1,0 +1,81 @@
+
+.admin-backdrop {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+ 
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  filter: brightness(0.7);
+  z-index: -1;
+  
+
+}
+
+.admin-login-container {
+  max-width: 400px;
+  width: 100%;
+  margin: 14% auto;
+  padding: 30px 60px;
+  background: rgba(255, 255, 255, 0.92);
+  border-radius: 12px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+  text-align: center;
+ margin-left: 80px;
+  background-image: url("https://wallpapers.com/images/hd/pastel-abstract-29bf1vqtsxzmq3qc.jpg");
+}
+
+
+.admin-login-header {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 30px;
+  color: #135f5e;
+}
+
+
+.form-input {
+  width: 100%;
+  padding: 12px 14px;
+  margin-bottom: 18px;
+  border: 1.5px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.form-input:focus {
+  border-color: #38a5ff;
+  box-shadow: 0 0 7px #38a5ff66;
+}
+
+.login-btn {
+  width: 60%;
+  padding: 12px;
+  background-color: #007bff;
+  color: white;
+  font-weight: 700;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1.1rem;
+  transition: background-color 0.3s ease;
+}
+
+.login-btn:hover,
+.login-btn:focus {
+  background-color: #0056b3;
+}
+
+
+.error {
+  color: #d51a4f;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+

@@ -1,0 +1,107 @@
+.orderhistory-container {
+  max-width: 800px;
+  margin: 40px auto 60px;
+  padding: 0 20px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #222;
+  background-color: #ffffff;
+  box-sizing: border-box;
+}
+
+.orderhistory-main {
+  text-align: center;
+}
+
+
+.orderhistory-main h2 {
+  font-size: 2em;
+  margin-bottom: 30px;
+  color: #000;
+}
+
+.orders-list {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.order-card {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 20px;
+  background: #fafafa;
+  text-align: left;
+}
+
+.order-card h3 {
+  margin-top: 0;
+  margin-bottom: 12px;
+  color: #1d72b8;
+}
+
+.orderhistory-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 15px;
+}
+
+.orderhistory-table th,
+.orderhistory-table td {
+  border: 1px solid #ccc;
+  padding: 10px 12px;
+}
+
+.orderhistory-table th {
+  background-color: #f4f4f4;
+  font-weight: 600;
+  color: #333;
+}
+
+.orderhistory-product-info {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.orderhistory-product-image {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 6px;
+  border: 1px solid #bbb;
+}
+
+.orderhistory-total {
+  font-size: 1.2em;
+  font-weight: 700;
+  color: #1d72b8;
+}
+
+.back-btn {
+  padding: 12px 30px;
+  font-size: 16px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  background-color: #555;
+  color: white;
+  margin-top: 20px;
+  transition: background-color 0.3s ease;
+}
+
+.back-btn:hover {
+  background-color: #333;
+}
+
+@media (max-width: 600px) {
+  .orderhistory-product-info {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .orderhistory-product-image {
+    width: 100%;
+    max-width: 120px;
+    height: auto;
+  }
+}

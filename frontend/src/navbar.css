@@ -1,0 +1,48 @@
+.custom-navbar {
+  position: sticky;
+  top: 0;
+  left: 0;
+  width: 100vw; /* full viewport width */
+  background-color: #b4afd4;
+  color: #5a5a9a;
+  display: flex;
+  justify-content: end; /* center the nav content */
+  z-index: 10000;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  padding: 12px 0;
+  box-sizing: border-box;
+  margin: 0;
+  overflow-x: auto; /* horizontal scroll if needed on small screens */
+   margin-top: -130px;
+  margin-left: -128px;
+   position: sticky;
+}
+
+.custom-navbar-links {
+  list-style: none;
+  display: flex;
+  gap: 28px;
+  margin: 0;
+  padding: 0 20px; /* horizontal padding so nav items have space */
+  white-space: nowrap; /* prevent wrapping to next line */
+}
+
+.custom-navbar-links li a {
+  color: #4e4eaf;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 15px;
+  transition: color 0.25s ease, background-color 0.25s ease;
+  user-select: none;
+  padding: 6px 12px;
+  border-radius: 5px;
+  display: inline-block;
+  white-space: nowrap;
+}
+
+.custom-navbar-links li a:hover,
+.custom-navbar-links li a.active {
+  color: #223366;
+  background: #cfcce7;
+}

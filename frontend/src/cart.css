@@ -1,0 +1,149 @@
+
+body, html {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #fff;
+  color: black; 
+}
+
+
+.cart-page {
+  max-width: 800px;
+  margin: 40px auto 60px;
+  padding: 0 20px;
+  color: black;
+}
+
+.cart-page h1 {
+  margin-bottom: 24px;
+  font-size: 2rem;
+  text-align: center;
+  color: black;
+}
+
+
+.cart-items table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 20px;
+}
+
+.cart-items th, 
+.cart-items td {
+  padding: 12px 15px;
+  border-bottom: 1px solid #ddd;
+  text-align: center;
+  vertical-align: middle;
+  color: black;
+}
+
+.cart-items th {
+  background-color: #f0f4f9;
+  font-weight: 600;
+  color: black;
+}
+
+
+.cart-item-img {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 6px;
+  box-shadow: 0 0 6px rgba(0,0,0,0.1);
+}
+
+
+.quantity-control button {
+  background-color: rgb(43, 0, 128);
+  border: none;
+  color: white;
+  padding: 6px 12px;
+  margin: 0 4px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background-color 0.25s ease;
+}
+.quantity-control button:hover {
+  background-color: rgb(30, 0, 90);
+}
+.quantity-control span {
+  font-weight: 700;
+  font-size: 1.1rem;
+  min-width: 20px;
+  display: inline-block;
+  text-align: center;
+}
+
+
+.remove-btn {
+  background-color: rgb(43, 0, 128);
+  border: none;
+  color: white;
+  padding: 8px 14px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background-color 0.25s ease;
+}
+.remove-btn:hover {
+  background-color: rgb(30, 0, 90);
+}
+
+.buy-now-btn {
+  background-color: rgb(43, 0, 128);
+  border: none;
+  color: white;
+  padding: 10px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background-color 0.25s ease;
+}
+.buy-now-btn:hover {
+  background-color: rgb(0, 37, 100);
+}
+
+
+.cart-summary {
+  font-size: 1.6rem;
+  text-align: right;
+  padding: 10px 0;
+  border-top: 2px solid #1d72b8;
+  font-weight: 700;
+  color: black;
+}
+
+.checkout-btn {
+  margin-top: 10px;
+  background-color: rgb(43, 0, 128);
+  color: white;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 700;
+  font-size: 1rem;
+  transition: background-color 0.25s ease;
+}
+.checkout-btn:hover {
+  background-color: rgb(0, 37, 100);
+}
+
+
+@media (max-width: 600px) {
+  .cart-item-img {
+    width: 80px;
+    height: 80px;
+  }
+  .quantity-control button {
+    padding: 6px 10px;
+  }
+  .cart-page {
+    padding: 0 10px;
+  }
+  .cart-summary {
+    font-size: 1.4rem;
+  }
+}
