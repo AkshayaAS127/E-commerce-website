@@ -24,7 +24,7 @@ function AdminLogin() {
 
     try {
 
-      const response = await axios.post("http://localhost:3000/login", form);
+      const response = await axios.post("http://localhost:3000/admin/login", form);
 
       
       if (response.data && response.data.id) {

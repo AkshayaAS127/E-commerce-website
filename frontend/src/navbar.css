@@ -2,18 +2,18 @@
   position: sticky;
   top: 0;
   left: 0;
-  width: 100vw; /* full viewport width */
+  width: 101vw; 
   background-color: #b4afd4;
   color: #5a5a9a;
   display: flex;
-  justify-content: end; /* center the nav content */
+  justify-content: end; 
   z-index: 10000;
   box-shadow: 0 2px 5px rgba(0,0,0,0.1);
   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
   padding: 12px 0;
   box-sizing: border-box;
   margin: 0;
-  overflow-x: auto; /* horizontal scroll if needed on small screens */
+  overflow-x: auto; 
    margin-top: -130px;
   margin-left: -128px;
    position: sticky;
@@ -24,8 +24,8 @@
   display: flex;
   gap: 28px;
   margin: 0;
-  padding: 0 20px; /* horizontal padding so nav items have space */
-  white-space: nowrap; /* prevent wrapping to next line */
+  padding: 0 20px;
+  white-space: nowrap;
 }
 
 .custom-navbar-links li a {

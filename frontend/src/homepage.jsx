@@ -2,9 +2,9 @@ import React, { useState, useEffect } from 'react';
 import { useNavigate } from 'react-router-dom';
 import axios from 'axios';
 import './homepage.css';
+import Footer from "./footer";
 
 const categories = ['All', 'Fashion', 'Electronics', 'Beauty', 'Sports', 'Home', 'Books'];
-
 const heartOutline = "♡";
 const heartFilled = "♥";
 
@@ -14,10 +14,8 @@ function Homepage() {
   const [selectedCategory, setSelectedCategory] = useState('All');
   const [wishlist, setWishlist] = useState([]);
   const navigate = useNavigate();
-
   const userId = localStorage.getItem('id');
 
-  
   useEffect(() => {
     fetch('http://localhost:3000/find2')
       .then(res => res.json())
@@ -25,7 +23,6 @@ function Homepage() {
       .catch(() => setProducts([]));
   }, []);
 
-  
   useEffect(() => {
     async function fetchWishlist() {
       if (!userId) {
@@ -61,7 +58,7 @@ function Homepage() {
       alert("Please log in to add items to cart.");
       return;
     }
-    const productId = product._id || product.id; 
+    const productId = product._id || product.id;
     try {
       const res = await fetch("http://localhost:3000/add", {
         method: "POST",
@@ -114,15 +111,16 @@ function Homepage() {
 
   return (
     <div className="homepage-container">
-      <nav className="navbars">
-        <div className="navbar-logo">Store</div>
-        <ul className="navbar-links">
+      {/* ProductListPage Navbar replicated here */}
+      <nav className="productlist-navbar">
+        <div className="productlist-logo"></div>
+        <ul className="productlist-links">
           <li><a href="/">Home</a></li>
           <li><a href="/products">Products</a></li>
           <li><a href="/cart">Cart</a></li>
           <li><a href="/wishlist">Wishlist</a></li>
           <li><a href="/profile">Profile</a></li>
-          <li><a href="/Logout">Logout</a></li>
+          <li><a href="/">Logout</a></li>
         </ul>
       </nav>
 
@@ -182,7 +180,7 @@ function Homepage() {
                       userSelect: 'none',
                       transition: 'color 0.3s',
                       marginLeft: '10px',
-                      marginTop:'-17px'
+                      marginTop: '-17px'
                     }}
                     title={inWishlist ? 'Remove from Wishlist' : 'Add to Wishlist'}
                     onClick={() => toggleWishlist(product)}
@@ -203,42 +201,7 @@ function Homepage() {
         </div>
       </main>
 
-      <footer className="footer">
-        <div className="footer-title">Top Brands</div>
-        <div className="brand-logos">
-          <img src="https://tse2.mm.bing.net/th/id/OIP.ZRONvRllaSV6Dzv52zNF3gHaEK?pid=Api&P=0&h=180" alt="Nike" className="brand-logo" />
-          <img src="https://tse3.mm.bing.net/th/id/OIP.aw4ynosen6elgMpjUjaUBwHaEK?pid=Api&P=0&h=180" alt="Adidas" className="brand-logo" />
-          <img src="https://tse1.mm.bing.net/th/id/OIP.955iUJ0gRGJN5c7wIKVU4gHaEK?pid=Api&P=0&h=180" alt="Apple" className="brand-logo" />
-          <img src="https://www.pngarts.com/files/3/Samsung-Logo-Transparent-Image.gif" alt="Samsung" className="brand-logo" />
-          <img src="https://logos-world.net/wp-content/uploads/2020/04/Sony-Logo-1962-1969.png" alt="Sony" className="brand-logo" />
-        </div>
-        <div className="footer-links-section">
-          <div className="footer-column">
-            <h4>Store</h4>
-            <a href="/">Home</a>
-            <a href="/products">Shop</a>
-            <a href="/wishlist">Wishlist</a>
-            <a href="/cart">Cart</a>
-          </div>
-          <div className="footer-column">
-            <h4>Help</h4>
-            <a href="/contact">Contact Us</a>
-            <a href="/faq">FAQs</a>
-            <a href="/returns">Returns</a>
-            <a href="/shipping">Shipping Info</a>
-          </div>
-          <div className="footer-column">
-            <h4>About Us</h4>
-            <a href="/about">Our Story</a>
-            <a href="/careers">Careers</a>
-            <a href="/terms">Terms</a>
-            <a href="/privacy">Privacy Policy</a>
-          </div>
-        </div>
-        <div className="footer-bottom">
-          <p>© {new Date().getFullYear()} Store. All rights reserved.</p>
-        </div>
-      </footer>
+      <Footer />
     </div>
   );
 }

@@ -1,48 +1,88 @@
+
 html, body {
   margin: 0;
   padding: 0;
-  height: 100%;
-  overflow: hidden; 
+  min-height: 100%;
+  width: 100%;
+  overflow-x: hidden;
   font-family: sans-serif;
+  
+}
+
+
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 60px;
+  background-color: rgba(180, 175, 212, 0.4);
+  padding: 0 32px;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  z-index: 1001;
+  box-sizing: border-box;
+  backdrop-filter: saturate(180%) blur(20px);
+}
+
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 24px;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar ul li a,
+.navbar ul li .active {
+  color: #4e4eaf;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 16px;
+  padding: 6px 12px;
+  border-radius: 6px;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.navbar ul li a:hover,
+.navbar ul li .active {
+  background-color: rgba(207, 204, 231, 0.5);
+  color: #223366;
 }
 
 .login-container {
-  position: fixed;
-  top: 0; 
-  left: 0;
-  height: 100vh;
-  width: 100vw;
+  min-height: 100vh;
+  width: 100%;
+  
+  background-size: cover;
   display: flex;
   align-items: center;
   justify-content: center;
-  background: url('https://wallpapercave.com/wp/wp4720681.jpg') no-repeat center center;
-  background-size: cover;
-  overflow: hidden;
-  margin: 0;
-  padding: 0;
-  z-index: 1000;
+  padding-top: 80px;
+  box-sizing: border-box;
+  position: relative;
+  z-index: 0;
+      margin-top: -100px;
 }
 
-.login-container::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background-color: rgba(161, 148, 148, 0.4);
-  z-index: 0;
-}
+
+
+
 
 .login-form {
   position: relative;
   z-index: 1;
-  background: rgba(169, 160, 160, 0.758);
+  background: rgba(169, 160, 160, 0.75);
   width: 340px;
-  padding: 8px 28px;
+  padding: 28px;
   border-radius: 8px;
-  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
   display: flex;
   flex-direction: column;
-  gap: 2px;
-  
+  gap: 14px;
+  max-width: 95vw;
 }
 
 .login-form h2 {
@@ -50,6 +90,7 @@ html, body {
   text-align: center;
   color: #1d1d1d;
 }
+
 
 .form-group {
   display: flex;
@@ -68,9 +109,10 @@ html, body {
   font-size: 15px;
   border: 1px solid #ccc;
   border-radius: 5px;
-  resize: vertical;
   box-sizing: border-box;
+  resize: vertical;
 }
+
 
 .login-error {
   color: #d0312d;
@@ -98,6 +140,7 @@ html, body {
   background: #1666a3;
 }
 
+
 .signup-link {
   margin-top: 10px;
   font-size: 14px;
@@ -115,16 +158,62 @@ html, body {
   text-decoration: underline;
 }
 
-@media (max-width: 400px) {
+
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(0,0,0,0.3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2000;
+}
+
+.modal-content {
+  background: white;
+  padding: 24px 32px;
+  border-radius: 8px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.25);
+  text-align: center;
+}
+
+.modal-content h3 {
+  margin-bottom: 20px;
+  color: #1d1d1d;
+}
+
+.modal-button {
+  background-color: #1d72b8;
+  color: white;
+  border: none;
+  padding: 10px 24px;
+  font-size: 16px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.modal-button:hover {
+  background-color: #1666a3;
+}
+
+
+@media (max-width: 500px) {
   .login-form {
-    width: 90vw;
-    padding: 24px 20px;
+    width: 96vw;
+    padding: 20px 6vw;
   }
-  
-  
+
   .form-group input,
   .form-group textarea {
     font-size: 14px;
     padding: 8px;
+  }
+
+  .navbar {
+    padding: 0 2vw;
   }
 }

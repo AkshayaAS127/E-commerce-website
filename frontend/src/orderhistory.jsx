@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from "react";
 import axios from "axios";
 import { useNavigate } from "react-router-dom";
-import CustomNavbar from "./navbar"; // import navbar
+import CustomNavbar from "./navbar"; 
 import Footer from "./footer";
 import "./orderhistory.css";
 

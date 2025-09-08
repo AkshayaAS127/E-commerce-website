@@ -64,13 +64,14 @@ function ProductListPage() {
   return (
     <div className="productlist-container">
       <nav className="productlist-navbar">
-        <div className="productlist-logo">Products</div>
+        <div className="productlist-logo"></div>
         <ul className="productlist-links">
           <li><a href="/home">Home</a></li>
+          <li><a href="/products">Products</a></li>
           <li><a href="/cart">Cart</a></li>
           <li><a href="/wishlist">Wishlist</a></li>
           <li><a href="/profile">Profile</a></li>
-          <li><a href="/home">Logout</a></li>
+          <li><a href="/">Logout</a></li>
         </ul>
       </nav>
 
@@ -135,7 +136,7 @@ function ProductListPage() {
         </div>
       </main>
 
-      <Footer />  {/* Add Footer here */}
+      <Footer /> 
     </div>
   );
 }

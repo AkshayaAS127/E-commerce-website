@@ -2,37 +2,95 @@
 html, body {
   margin: 0;
   padding: 0;
-  height: 100%;
+  min-height: 100%;
   width: 100%;
-  
+  overflow-x: hidden;
   font-family: sans-serif;
 }
 
 
+.page-wrapper {
+  min-height: 100vh;
+  width: 100%;
+ 
+  background-size: cover;   
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
+
+
+
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 60px;
+  background-color: rgba(180, 175, 212, 0.4);
+  padding: 0 32px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1001;
+  backdrop-filter: saturate(180%) blur(20px);
+  box-sizing: border-box;
+}
+
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 24px;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar ul li a,
+.navbar ul li .active {
+  color: #4e4eaf;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 16px;
+  padding: 6px 12px;
+  border-radius: 6px;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.navbar ul li a:hover,
+.navbar ul li .active {
+  background-color: rgba(207, 204, 231, 0.5);
+  color: #223366;
+}
+
+
 .login-container {
-  height: 100vh;       
-  width: 100vw;       
+  flex: 1;
   display: flex;
   align-items: center;
   justify-content: center;
-  background: url('https://wallpapercave.com/wp/wp4720681.jpg') no-repeat center center;
-  background-size: cover;
-  margin: -216px;           
+  padding-top: 80px; 
+  box-sizing: border-box;
+  position: relative;
 }
+
+
+
 
 
 .login-form {
-  background: rgba(185, 178, 178, 0.35); 
-  padding: 32px 28px;
-  border-radius: 8px;
-  box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+  position: relative;
+  z-index: 1;
+background: rgb(241 233 233 / 44%);
   width: 340px;
+  padding: 28px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
   display: flex;
   flex-direction: column;
-  gap: 16px;
-
+  gap: 14px;
+  max-width: 95vw;
 }
-
 
 .login-form h2 {
   margin-bottom: 16px;
@@ -65,7 +123,6 @@ html, body {
   background: #fff0f0;
   padding: 7px 10px;
   border-radius: 5px;
-  margin-bottom: 10px;
   font-size: 14px;
   text-align: center;
 }
@@ -92,6 +149,7 @@ html, body {
   margin-top: 10px;
   font-size: 14px;
   text-align: center;
+  color: #1666a3;
 }
 
 .signup-link a {
@@ -102,4 +160,21 @@ html, body {
 
 .signup-link a:hover {
   text-decoration: underline;
+}
+
+
+@media (max-width: 500px) {
+  .login-form {
+    width: 96vw;
+    padding: 20px 6vw;
+  }
+
+  .form-group input {
+    font-size: 14px;
+    padding: 8px;
+  }
+
+  .navbar {
+    padding: 0 2vw;
+  }
 }

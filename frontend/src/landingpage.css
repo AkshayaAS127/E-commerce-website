@@ -22,6 +22,7 @@ html, body {
   display: flex;
   flex-direction: column;
   overflow: hidden;
+   justify-content: end; 
 }
 
 
@@ -37,6 +38,10 @@ html, body {
   justify-content: flex-end;
   background: rgba(255, 255, 255, 0.3); 
   z-index: 10;
+  background-color: #b4afd42e;
+   position: sticky;
+ 
+  
 }
 
 .navbar ul {

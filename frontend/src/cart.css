@@ -1,16 +1,16 @@
-
 body, html {
   margin: 0;
   padding: 0;
   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
   background-color: #fff;
-  color: black; 
-}
+  color: black;
+    background: url('https://wallpapercave.com/wp/wp4720681.jpg') no-repeat center center fixed;
 
+}
 
 .cart-page {
   max-width: 800px;
-  margin: 40px auto 60px;
+  margin: 0 auto 60px;
   padding: 0 20px;
   color: black;
 }
@@ -22,16 +22,15 @@ body, html {
   color: black;
 }
 
-
 .cart-items table {
   width: 100%;
   border-collapse: collapse;
   margin-bottom: 20px;
 }
 
-.cart-items th, 
+.cart-items th,
 .cart-items td {
-  padding: 12px 15px;
+ padding: 25px 15px;
   border-bottom: 1px solid #ddd;
   text-align: center;
   vertical-align: middle;
@@ -44,7 +43,6 @@ body, html {
   color: black;
 }
 
-
 .cart-item-img {
   width: 60px;
   height: 60px;
@@ -53,6 +51,11 @@ body, html {
   box-shadow: 0 0 6px rgba(0,0,0,0.1);
 }
 
+.quantity-control {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
 
 .quantity-control button {
   background-color: rgb(43, 0, 128);
@@ -65,9 +68,11 @@ body, html {
   font-weight: 600;
   transition: background-color 0.25s ease;
 }
+
 .quantity-control button:hover {
   background-color: rgb(30, 0, 90);
 }
+
 .quantity-control span {
   font-weight: 700;
   font-size: 1.1rem;
@@ -76,9 +81,15 @@ body, html {
   text-align: center;
 }
 
+.cart-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  align-items: center;
+}
 
 .remove-btn {
-  background-color: rgb(43, 0, 128);
+  background-color: #b80000;
   border: none;
   color: white;
   padding: 8px 14px;
@@ -86,13 +97,15 @@ body, html {
   cursor: pointer;
   font-weight: 600;
   transition: background-color 0.25s ease;
+  margin-bottom: 4px;
 }
+
 .remove-btn:hover {
-  background-color: rgb(30, 0, 90);
+  background-color: #790000;
 }
 
 .buy-now-btn {
-  background-color: rgb(43, 0, 128);
+  background-color: #194c8c;
   border: none;
   color: white;
   padding: 10px 15px;
@@ -101,10 +114,10 @@ body, html {
   font-weight: 600;
   transition: background-color 0.25s ease;
 }
-.buy-now-btn:hover {
-  background-color: rgb(0, 37, 100);
-}
 
+.buy-now-btn:hover {
+  background-color: #102c57;
+}
 
 .cart-summary {
   font-size: 1.6rem;
@@ -117,7 +130,7 @@ body, html {
 
 .checkout-btn {
   margin-top: 10px;
-  background-color: rgb(43, 0, 128);
+  background-color: #1d2781;
   color: white;
   padding: 12px 24px;
   border: none;
@@ -127,23 +140,66 @@ body, html {
   font-size: 1rem;
   transition: background-color 0.25s ease;
 }
+
 .checkout-btn:hover {
-  background-color: rgb(0, 37, 100);
+  background-color: #14356e;
 }
 
+.cart-empty,
+.cart-loading {
+  min-height: 400px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
 
+.cart-empty h2,
+.cart-loading h2 {
+  color: #1d2781;
+}
+
+.back-link {
+  background: #ece9f7;
+  color: #1d2781;
+  border: 1px solid #1d2781;
+  padding: 11px 23px;
+  font-size: 1.05rem;
+  font-weight: 600;
+  border-radius: 6px;
+  margin-top: 28px;
+  cursor: pointer;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+.back-link:hover {
+  background: #e5ebff;
+  color: #14356e;
+}
+
+/* Responsive styles */
 @media (max-width: 600px) {
   .cart-item-img {
-    width: 80px;
-    height: 80px;
+    width: 48px;
+    height: 48px;
   }
   .quantity-control button {
-    padding: 6px 10px;
+    padding: 6px 9px;
+    font-size: 0.95em;
   }
   .cart-page {
-    padding: 0 10px;
+    padding: 0 7px;
   }
   .cart-summary {
-    font-size: 1.4rem;
+    font-size: 1.15rem;
+  }
+  .cart-actions {
+    flex-direction: row;
+    gap: 4px;
+  }
+  .remove-btn,
+  .buy-now-btn {
+    padding: 7px 7px;
+    font-size: 0.93em;
   }
 }

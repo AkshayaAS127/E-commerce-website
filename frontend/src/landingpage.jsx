@@ -15,7 +15,7 @@ const LandingPage = () => {
       <header className="hero">
         <h1>Welcome to Our Website</h1>
         <p>Discover the best products and services</p>
-        <Link to="/home">
+        <Link to="/login">
           <button className="get-started-button">Shop Now</button>
         </Link>
       </header>

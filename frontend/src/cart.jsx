@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from "react";
 import { useNavigate } from "react-router-dom";
-import CustomNavbar from "./navbar"; // Import the navbar component
+import CustomNavbar from "./navbar";
 import Footer from "./footer";
 import "./homepage.css";
 import "./cart.css";
@@ -65,9 +65,10 @@ function Cart() {
 
   const removeItem = async (productId) => {
     try {
-      const res = await fetch(`http://localhost:3000/remove/${productId}?userId=${userId}`, {
-        method: "DELETE",
-      });
+      const res = await fetch(
+        `http://localhost:3000/remove/${productId}?userId=${userId}`,
+        { method: "DELETE" }
+      );
       const data = await res.json();
       if (res.ok) setCart(data.cart);
       else alert(data.message || "Failed to remove item");
@@ -145,8 +146,12 @@ function Cart() {
                       className="cart-item-img"
                     />
                   </td>
-                  <td data-label="Product">{item.productId.Products || "Unnamed Product"}</td>
-                  <td data-label="Price">₹{item.productId.Price?.toFixed(2) || "0.00"}</td>
+                  <td data-label="Product">
+                    {item.productId.Products || "Unnamed Product"}
+                  </td>
+                  <td data-label="Price">
+                    ₹{item.productId.Price?.toFixed(2) || "0.00"}
+                  </td>
                   <td data-label="Quantity">
                     <div className="quantity-control">
                       <button onClick={() => decreaseQuantity(item.productId._id)}>-</button>
@@ -154,15 +159,22 @@ function Cart() {
                       <button onClick={() => increaseQuantity(item.productId._id)}>+</button>
                     </div>
                   </td>
-                  <td data-label="Subtotal">₹{(item.productId.Price * item.quantity).toFixed(2)}</td>
+                  <td data-label="Subtotal">
+                    ₹{(item.productId.Price * item.quantity).toFixed(2)}
+                  </td>
                   <td data-label="Actions">
                     <div className="cart-actions">
-                      <button className="remove-btn" onClick={() => removeItem(item.productId._id)}>
+                      <button
+                        className="remove-btn"
+                        onClick={() => removeItem(item.productId._id)}
+                      >
                         Remove
                       </button>
                       <button
                         className="buy-now-btn"
-                        onClick={() => handleBuyNow(item.productId, item.quantity)}
+                        onClick={() =>
+                          handleBuyNow(item.productId, item.quantity)
+                        }
                       >
                         Buy Now
                       </button>

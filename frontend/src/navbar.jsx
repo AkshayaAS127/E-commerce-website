@@ -15,7 +15,7 @@ function CustomNavbar() {
     <nav className="custom-navbar">
       <ul className="custom-navbar-links">
         <li>
-          <NavLink to="/" className={({ isActive }) => isActive ? 'active' : ''}>
+          <NavLink to="/home" className={({ isActive }) => isActive ? 'active' : ''}>
             Home
           </NavLink>
         </li>

@@ -82,10 +82,11 @@ function AdminProduct() {
                 <td>{prod.Products}</td>
                 <td>₹{Number(prod.Price).toFixed(2)}</td>
                 <td>{prod.Description}</td>
-                <td>
-                  <button onClick={() => handleUpdateClick(prod._id)}>Update</button>{" "}
-                  <button onClick={() => handleDelete(prod._id)}>Delete</button>
-                </td>
+            <td>
+  <button className="btn-update" onClick={() => handleUpdateClick(prod._id)}>Update</button>{" "}
+  <button className="btn-delete" onClick={() => handleDelete(prod._id)}>Delete</button>
+</td>
+
               </tr>
             );
           })}

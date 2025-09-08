@@ -1,8 +1,8 @@
-/* footer.css */
+
 .footer {
   width: 100%;
   padding: 28px 0 22px 0;
-  background: #ffffff;
+ background: #d3cccc2e;
   color: #fff;
   display: flex;
   flex-direction: column;

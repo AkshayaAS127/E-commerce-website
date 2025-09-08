@@ -38,7 +38,6 @@ function App() {
         <Route path="/adminproduct" element={<AdminProduct />} />
         <Route path="/addprod" element={<AddProduct />} />
         <Route path="/orderhistory" element={<OrderHistory />} />
-        {/* The correct ProductUpdate route: */}
         <Route path="/productupdate/:id" element={<ProductUpdate />} />
       </Routes>
     </BrowserRouter>

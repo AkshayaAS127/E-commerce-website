@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { useNavigate } from 'react-router-dom';
+import { useNavigate, NavLink } from 'react-router-dom';
 import axios from 'axios';
 import './login.css';
 
@@ -24,7 +24,7 @@ function Login() {
 
     try {
       const response = await axios.post('http://localhost:3000/login', form);
-      
+
       if (response.data && response.data.id) {
         localStorage.setItem('id', response.data.id);
         alert('Login successful!');
@@ -38,37 +38,47 @@ function Login() {
   };
 
   return (
-    <div className="login-container">
-      <form className="login-form" onSubmit={handleSubmit}>
-        <h2>E-Commerce Login</h2>
-        {error && <div className="login-error">{error}</div>}
-        <div className="form-group">
-          <label>Email</label>
-          <input
-            type="Email"
-            name="Email"
-            value={form.email}
-            onChange={handleChange}
-            placeholder="Enter your email"
-            autoComplete="username"
-          />
-        </div>
-        <div className="form-group">
-          <label>Password</label>
-          <input
-            type="Password"
-            name="Password"
-            value={form.password}
-            onChange={handleChange}
-            placeholder="Enter your password"
-            autoComplete="current-password"
-          />
-        </div>
-        <button type="submit">Login</button>
-        <p className="signup-link">
-          Don't have an account? <a href="/signup">Sign up</a>
-        </p>
-      </form>
+    <div className="page-wrapper">
+      <nav className="navbar">
+        <ul>
+          <li><NavLink to="/" className={({ isActive }) => isActive ? "active" : ""}>Home</NavLink></li>
+          <li><NavLink to="/login" className={({ isActive }) => isActive ? "active" : ""}>Login</NavLink></li>
+          <li><NavLink to="/signup" className={({ isActive }) => isActive ? "active" : ""}>Sign Up</NavLink></li>
+        </ul>
+      </nav>
+
+      <div className="login-container">
+        <form className="login-form" onSubmit={handleSubmit}>
+          <h2>E-Commerce Login</h2>
+          {error && <div className="login-error">{error}</div>}
+          <div className="form-group">
+            <label>Email</label>
+            <input
+              type="email"
+              name="Email"
+              value={form.Email}
+              onChange={handleChange}
+              placeholder="Enter your email"
+              autoComplete="username"
+            />
+          </div>
+          <div className="form-group">
+            <label>Password</label>
+            <input
+              type="password"
+              name="Password"
+              value={form.Password}
+              onChange={handleChange}
+              placeholder="Enter your password"
+              autoComplete="current-password"
+            />
+          </div>
+          <button type="submit">Login</button>
+          <p className="signup-link">
+            Don't have an account? <NavLink to="/signup">Sign up</NavLink>
+          </p>
+        </form>
+      </div>
     </div>
   );
 }

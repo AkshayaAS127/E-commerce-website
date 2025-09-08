@@ -5,7 +5,7 @@ const prod = require('./controller/productcontroller');
 const cart= require('./controller/cartcontroller')
 const wishlist= require('./controller/wishlistcontroller')
 const order= require('./controller/ordercontroller')
-
+const admin = require('./controller/admincontroller');
 
 router.get('/commerce', (req, res) => { 
   res.send("Hello, Welcome");
@@ -32,6 +32,8 @@ router.post("/wishlist/me", wishlist.getWishlist);
 router.post("/removewishlist", wishlist.removeFromWishlist);
 router.post("/buynow", order.buyNow);        
 router.get("/orders", order.orderHistory);
+router.post("/admin/login", admin.adminLogin);
+router.post('/admin/save', admin.saveAdmin);
 
 module.exports = router;
 

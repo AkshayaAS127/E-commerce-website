@@ -73,7 +73,7 @@ function ProductDetailPage() {
         );
         setIsInWishlist(true);
       }
-      // Navigate to wishlist page after toggling
+    
       navigate('/wishlist');
     } catch (e) {
       alert("Wishlist operation failed. Try again!");

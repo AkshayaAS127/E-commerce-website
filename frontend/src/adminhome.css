@@ -42,19 +42,19 @@
   display: flex;
   flex-direction: column;
   position: relative;
-  margin: 0; /* ⛔ remove negative margins */
+  margin: 0;
 }
 
-/* Fixed Navbar spans full width */
+
 .admin-navbar {
   background-color: #1e1e2f;
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 14px 24px;  /* fixed - you had `14px24px` missing a space */
+  padding: 14px 24px;  
   color: white;
   width: 97%;
-  position: fixed;   /* ✅ fixed instead of sticky */
+  position: fixed;   
   top: 0;
   left: 0;
   z-index: 1000;
@@ -89,7 +89,7 @@
   color: #f9b234;
 }
 
-/* Main content takes space after fixed navbar */
+
 .admin-main {
   flex: 1;
   display: flex;
@@ -97,7 +97,7 @@
   justify-content: center;  
   align-items: center;      
   text-align: center;
-  padding: 80px 20px 20px; /* ✅ Add top padding to push below navbar */
+  padding: 80px 20px 20px;
       margin-left: -176px;
 }
 
@@ -114,7 +114,7 @@
   margin-bottom: 30px;
 }
 
-/* Add Products Button */
+
 .add-product-btn {
   background-color: #796440;
   border: none;
